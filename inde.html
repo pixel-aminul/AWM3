@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>al- wahda core commitee</title>
+</head>
+    
+    <body>
+        <h1>welcome to al-wahda mates 28th batch</h1>
+
+   
+
+    <button onclick ="changingsection('cm','white')">cm</button>
+    <button onclick="changingsection('points','white')">points</button>
+    <button onclick="changingsection('report','white')">report</button>
+    <div id="cm">
+         cm section
+        
+        
+        
+    </div>
+    <div id="points">
+        points section
+        
+
+
+
+    </div>
+    <div id="report">
+      report section
+    
+
+
+    </div>
+    <video autoplay muted loop controls class="fullscreen-viedo">
+        <source src="sedo.mp4"type="video/mp4">
+    </video>
+    <style>
+        #cm,#points,#report{
+        display: none;
+        }
+            
+        body{
+            width: 100vw;
+            height: 100vh;
+            margin: 0px;
+            padding: 30px;
+            display: flex;
+            align-items: center;
+            text-align: center;
+            flex-direction: column;
+            
+            
+            
+
+            }
+
+
+            h1{
+                font-size: 100px;
+                color: rgb(76, 76, 226);
+                font-style: oblique;
+                font-family: Georgia, 'Times New Roman', Times, serif;
+                font-weight: bold;
+                align-items: center;
+
+
+             }
+             button{
+                font-size: 100px;
+                border-radius: 12%;
+                width: 400px;
+
+             }
+             .fullscreen-viedo{
+                width: 100vw;
+                height: 100vh;
+                position: fixed;
+                top: 0;
+                left: 0;
+                object-fit: cover;
+                z-index:-1;
+
+
+
+             }
+            </style>
+
+            <script>
+
+
+        function changingsection(sectionid,bodycolor){
+        document.getElementById('cm').style.display='none';
+        document.getElementById('points').style.display='none';
+        document.getElementById('report').style.display='none';
+
+
+        document.body.style .backgroundColor=bodycolor;
+        document.getElementById(sectionid).style.display='block';
+        
+       }
+
+      </script>
+      </body>
+       </html>
